@@ -1,12 +1,15 @@
-import { useContext, useState } from "react";
-import Context from "../Context/Context";
+import { useState } from "react";
 import { Link } from "react-router-dom";
-import Cart from "../pages/Cart";
+import { useSelector } from "react-redux";
+
 
 const Header = () => {
-  const { count } = useContext(Context);
 
   const [showCategories, setCategories] = useState(false);
+
+  const CartItem = useSelector((state)=>state.cart.cartItem)
+
+ const count = CartItem.length;
 
   function SetCategory() {
     setCategories(!showCategories);

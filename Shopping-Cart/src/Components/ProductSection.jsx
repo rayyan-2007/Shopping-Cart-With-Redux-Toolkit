@@ -1,7 +1,7 @@
 import { addToCart } from "../Redux.jsx/CartSlice";
 import { removeFromCart } from "../Redux.jsx/CartSlice";
 import { useDispatch, useSelector } from "react-redux";
-import {Products} from "../Data/Product.json"
+import ProductData from "../Data/Product.json";
 
 const ProductSection = () => {
  
@@ -11,7 +11,7 @@ const ProductSection = () => {
   return (
     <>
       <div className="Product-Grid">
-        {Products.products.map((product) => (
+        {ProductData.products.map((product) => (
           <div className="card-parent" key={product.id}>
             <img
               className="card-image"

@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useDispatch, useSelector } from "react-redux";
 import { updateQuantity } from "../Redux.jsx/CartSlice"
-import { Products } from "../Data/Product.json";
+import ProductData from "../Data/Product.json";
 import cartimg from "../assets/cartimg.png";
 import CartHeader from "./CartHeader";
 import { Link } from "react-router-dom";
@@ -15,7 +15,7 @@ const Cart = () => {
 
   const CartItem = useSelector((state) => state.cart.cartItem);
   //The filter() method creates a new array containing only the elements that satisfy a particular condition.
-  const filterproduct = Products.products.filter((filtercart) => {
+  const filterproduct = ProductData.products.filter((filtercart) => {
     //The some() method checks whether at least one element satisfies a condition.
     return CartItem.some((item) => item.id === filtercart.id);
   });
@@ -24,7 +24,7 @@ const Cart = () => {
   //The reduce() method processes an array and reduces it to a single value.
   const SubTotal = CartItem.reduce((total, currentValue) => {
     //The find() method returns the first element that satisfies a condition.
-    const Product = Products.products.find(
+    const Product = ProductData.products.find(
       (product) => product.id === currentValue.id,
     );
 

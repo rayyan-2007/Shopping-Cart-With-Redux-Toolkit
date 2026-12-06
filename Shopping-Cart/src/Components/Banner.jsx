@@ -1,4 +1,4 @@
-import React from "react";
+
 import bannerImage from "../assets/NewBanner.png";
 const Banner = () => {
   return (
