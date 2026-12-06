@@ -1,7 +1,7 @@
 import "./App.css";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 import Home from "./Pages/Home";
-import Cart from "./pages/Cart";
+import Cart from "./Pages/Cart";
 import Error from "./Pages/Error";
 
 
