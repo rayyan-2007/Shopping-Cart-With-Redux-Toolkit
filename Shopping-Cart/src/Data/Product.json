@@ -1,0 +1,148 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "title": "Wireless Noise Cancelling Headphones",
+      "price": 4999,
+      "category": "Headphones",
+      "image": "https://m.media-amazon.com/images/I/710T1sZiT7L._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐⭐",
+        "count": 154
+      }
+    },
+    {
+      "id": 2,
+      "title": "SmartFit Pro Smartwatch",
+      "price": 9999,
+      "category": "SmartWatch",
+      "image": "https://m.media-amazon.com/images/I/61Z4EDex56L._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐⭐",
+        "count": 89
+      }
+    },
+    {
+      "id": 3,
+      "title": "UltraBass Bluetooth Speaker",
+      "price": 40099,
+      "category": "Speaker",
+      "image": "https://m.media-amazon.com/images/I/81nnmYys9bL._SL1500_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐",
+        "count": 276
+      }
+    },
+    {
+      "id": 4,
+      "title": "True Wireless Earbuds",
+      "price": 6999,
+      "category": "Headphones",
+      "image": "https://m.media-amazon.com/images/I/61ZeYix5cbL._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐⭐",
+        "count": 47
+      }
+    },
+    {
+      "id": 5,
+      "title": "Mechanical RGB Gaming Keyboard",
+      "price": 8999,
+      "category": "Keyboard",
+      "image": "https://m.media-amazon.com/images/I/61GssV6aCdL._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐",
+        "count": 632
+      }
+    },
+    {
+      "id": 6,
+      "title": "Precision Wireless Gaming Mouse",
+      "price": 4750,
+      "category": "Mouse",
+      "image": "https://m.media-amazon.com/images/I/51M2Diuzi+L._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐",
+        "count": 118
+      }
+    },
+    {
+      "id": 7,
+      "title": "27-inch Full HD Monitor",
+      "price": 19899,
+      "category": "Monitor",
+      "image": "https://m.media-amazon.com/images/I/81pvtaRKELL._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐",
+        "count": 205
+      }
+    },
+    {
+      "id": 8,
+      "title": "FastCharge Power Bank 20000mAh",
+      "price": 5889,
+      "category": "Power-Bank",
+      "image": "https://m.media-amazon.com/images/I/71QPD30PafL._SX679_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐⭐",
+        "count": 39
+      }
+    },
+    {
+      "id": 9,
+      "title": "4K Ultra HD Action Camera",
+      "price": 12999,
+      "category": "Camera",
+      "image": "https://m.media-amazon.com/images/I/41Vwd574NcL._SY300_SX300_QL70_FMwebp_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐",
+        "count": 321
+      }
+    },
+    {
+      "id": 10,
+      "title": "USB-C Fast Charging Cable",
+      "price": 5679,
+      "category": "USB-Cable",
+      "image": "https://m.media-amazon.com/images/I/7111d-fFzYL._SL1500_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐",
+        "count": 142
+      }
+    },
+    {
+      "id": 11,
+      "title": "Pro Gaming Controller",
+      "price": 2943,
+      "category": "JoySticks",
+      "image": "https://m.media-amazon.com/images/I/41liWSUVIjL._SX342_SY445_QL70_FMwebp_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐",
+        "count": 517
+      }
+    },
+    {
+      "id": 12,
+      "title": "Portable Laptop Stand",
+      "price": 999,
+      "category": "Laptop-Stand",
+      "image": "https://m.media-amazon.com/images/I/61i05gGBl3L._SX522_.jpg",
+      "status": true,
+      "rating": {
+        "rate": "⭐⭐⭐⭐⭐",
+        "count": 74
+      }
+    }
+  ]
+}
